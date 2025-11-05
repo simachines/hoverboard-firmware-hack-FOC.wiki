@@ -1,1 +1,7 @@
 DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wheel)![IMG](https://raw.githubusercontent.com/SiMachines/hoverboard-firmware-hack-FOC/refs/heads/main/docs/pictures/ranen%20wheelbase.png)
+
+
+- Brake resistor must be from 1 to 10 ohms. 
+- Recommended psu 24v - 36v 
+- For encoder mounting please check on google lots of examples
+- use 1024 ppr encoder minimum 
