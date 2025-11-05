@@ -1,6 +1,7 @@
 DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wheel)![IMG](https://raw.githubusercontent.com/SiMachines/hoverboard-firmware-hack-FOC/refs/heads/main/docs/pictures/ranen%20wheelbase.png)
 
-
+- HW-PWM is default with wheelbase
+- SW-PWM isn't needed unless you want to use it instead or want two inputs for joysticks etc.
 - Brake resistor must be from 1 to 10 ohms. 
 - Recommended psu 24v - 36v 
 - For encoder mounting please check on google lots of examples
