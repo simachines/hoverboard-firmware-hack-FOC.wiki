@@ -1,1 +1,1 @@
-Wiring
+Wiring![IMG](https://raw.githubusercontent.com/SiMachines/hoverboard-firmware-hack-FOC/refs/heads/main/docs/pictures/ranen%20wheelbase.png)
