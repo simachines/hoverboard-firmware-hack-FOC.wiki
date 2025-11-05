@@ -1,4 +1,4 @@
-For the reverse-engineered schematics of the mainboard, see [Schematic](/hoverboard-firmware-hack-FOC/docs/20150722_hoverboard_sch.pdf)
+For the reverse-engineered schematics of the mainboard, see [Schematic](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/docs/20150722_hoverboard_sch.pdf)
 ![mainboard_pinout](/docs/pictures/mainboard_pinout.png)
 
 The original Hardware supports two 4-pin cables that originally were connected to the two sideboards. They break out GND, 12/15V and USART2&3 of the Hoverboard mainboard. Both USART2&3 support UART, PWM, PPM, and iBUS input. Additionally, the USART2 can be used as 12bit ADC, while USART3 can be used for I2C. Note that while USART3 (right sideboard cable) is 5V tolerant, USART2 (left sideboard cable) is **not** 5V tolerant.
