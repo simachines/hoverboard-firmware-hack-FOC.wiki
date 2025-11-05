@@ -129,7 +129,7 @@ Dual motor control with encoders on both motors - default setup is for ffb joyst
 
 ```c
 #define DIAG_ENA                   0        // Disable diagnostics (allows stall)
-#### Motor Configuration
+#Motor Configuration
 #define N_POLE_PAIRS                15      // Standard hoverboard motors: 15                                     
 #define INACTIVITY_TIMEOUT         100      // Power-off timeout (minutes)
 #define HOCP                                // BKIN Tim 1/8 Hardware over-current protection
