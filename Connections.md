@@ -18,6 +18,7 @@ Typically, the mainboard brain is an [STM32F103RCT6](/docs/literature/[10]_STM32
 
 ### Brake Resistor Connections
 - Use high-wattage resistor (minimum 5W, usually recommended 50w for typical applications but I haven't face any issues yet with just 5W for ffb wheelbase)
+- From 1 ohm to 10 ohm. 
 
 **Internal Brake (`INTBRK_L_EN`):**
 - Connect brake resistor between motor driver phase A and GND
