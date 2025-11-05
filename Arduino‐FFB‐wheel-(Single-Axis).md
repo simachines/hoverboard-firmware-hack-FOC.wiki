@@ -8,3 +8,9 @@ DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wh
 - Use 1024 ppr encoder minimum 
 - Depending on your board the hw-pwm may be on a different pin, on my gd32f103 mcu board the pin is on the right (hall phc)
 - Psu is plugged in where battery normally connects, please be careful not  to invert connections because there is no reverse polarity protection and your driver, arduino, pc etc. may get damaged
+
+I used this hex on the pro micro  [HEX](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blob/main/Arduino/hoverserial/Singleaxisencoderpromicrowitheeprom.hex)
+
+Flash with [Xloader](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader)
+
+More [info](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader)
