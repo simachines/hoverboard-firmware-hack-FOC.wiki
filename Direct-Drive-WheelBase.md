@@ -6,3 +6,4 @@ DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wh
 - Recommended psu 24v - 36v 
 - For encoder mounting please check on google lots of examples
 - use 1024 ppr encoder minimum 
+- Depending on your board the hw-pwm may be on a different pin, on my gd32f103 mcu board the pin is on the right (hall phc)
