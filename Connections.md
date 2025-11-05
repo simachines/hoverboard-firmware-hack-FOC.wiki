@@ -41,6 +41,8 @@ Typically, the mainboard brain is an [STM32F103RCT6](/docs/literature/[10]_STM32
 
 ## Troubleshooting
 
+For more info [see](https://github.com/EFeru/hoverboard-firmware-hack-FOC/wiki/Troubleshooting)
+
 ### Driver not turning on
 - Turn on button doesnt turn on driver if supply under 24v
 - I use something metalic like a allan key and jiggle it between the pins a bit when using 19.5v supply (Do not use under 19v supply)
@@ -56,5 +58,4 @@ Typically, the mainboard brain is an [STM32F103RCT6](/docs/literature/[10]_STM32
  
 ### Motor not turning under its own power and making a electrical noise when turned
 - Triggered Voltage or current protection limits
-- 
 ---
