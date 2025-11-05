@@ -1,6 +1,6 @@
 ## ONE_AXIS_VARIANT Setup
 
-Single motor control with encoder feedback - default seetings setup for FFB WheelBase, change if your project is different
+Single motor control with encoder feedback - default settings setup for FFB WheelBase, change if your project is different
 
 #### MCU Selection
 ```c
@@ -45,7 +45,7 @@ Uses the left motor driver as a brake resistor (left motor must be disabled).
 ```
 
 #### Option B: External Brake Resistor
-Uses an external brake resistor connected positive psu supply in series with a mosfet/gate driver conntected to ground, can be a bts7960 for example if using with under 24v supply.
+Uses an external brake resistor connected positive psu supply in series with a mosfet/gate driver connected to ground, can be a bts7960 for example if using with under 24v supply.
 
 ```c
 #define EXTBRK_EN                           // Enable external brake resistor
@@ -64,7 +64,7 @@ Uses an external brake resistor connected positive psu supply in series with a m
 
 #define MAX_REGEN_CURRENT         0/20      // [A] Maximum regen current in 20mA steps
                                             // PSU: Set to 0/20 (0mA) 
-                                            // Battery: Set how much regenative braking you want to allow 20/20 (20ma), 40/20(40ma) etc.
+                                            // Battery: Set how much regenerative braking you want to allow 20/20 (20ma), 40/20(40ma) etc.
 ```
 
 **⚠️ Critical Notes:**
@@ -105,8 +105,8 @@ Choose your preferred input method:
 Dual motor control with encoders on both motors - default setup is for ffb joystick or seat belt puller using Software pwm inputs on right side uart port and external brake resistor on PA2 left uart port
 
 **Same setup as ONE_AXIS_VARIANT with a few differences:** 
-- Both Encoders enabled (ofcourse to achive two axis you need two encoders)
-- Both Motors enabled (ofcourse to achive two axis you need two motors)
+- Both Encoders enabled (of course to achieve two axis you need two encoders)
+- Both Motors enabled (of course to achieve two axis you need two motors)
 - External brake resistor (left driver is used by left motor now)
 - Software pwm(hardware pwm pin is used by encoder_y)
 ---
@@ -131,7 +131,7 @@ Dual motor control with encoders on both motors - default setup is for ffb joyst
 #define DIAG_ENA                   0        // Disable diagnostics (allows stall)
 #define N_POLE_PAIRS                15      // Standard hoverboard motors: 15                                     
 #define INACTIVITY_TIMEOUT         100      // Power-off timeout (minutes)
-#define HOCP                                // BKIN Tim 1/8 Hardware over-current protection
+#define HOCP                                // BKIN Tim 1/8 Hardware overcurrent protection
 #define BEEPER_OFF                          // Use led as buzzer
 #define DC_LINK_WATCHDOG_ENABLE             // Enable voltage and current monitoring watchdog on vbus (turns off driver in case of large voltage spike above/under vbus and large negative or positive current flow spikes)
 #define FIELD_WEAK_ENA             0        // Field weakening, set to 0 for disable
