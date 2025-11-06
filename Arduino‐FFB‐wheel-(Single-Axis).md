@@ -3,11 +3,12 @@ DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wh
 - HW-PWM is default with wheelbase
 - SW-PWM isn't needed unless you want to use it instead or want two inputs for joysticks etc.
 - Brake resistor must be from 1 to 10 ohms. 
-- Recommended psu 24v - 36v 
+- Recommended psu 24v - 42v (240w)
+- Minimum psu 19.5v, I used 130w but sometimes it turns off during gameplay because too weak. Also the board will not turn on from the power button with 19.5v, I have to bridge the button port contacts with something.
 - For encoder mounting please check on google lots of examples
 - Use 1024 ppr encoder minimum 
 - Depending on your board the hw-pwm may be on a different pin, on my gd32f103 mcu board the pin is on the right (hall phc)
-- Psu is plugged in where battery normally connects, please be careful not  to invert connections because there is no reverse polarity protection and your driver, arduino, pc etc. may get damaged
+- Psu is plugged in to the xt60 battery connector inplace of the battery, please be careful not to invert connections because there is no reverse polarity protection and your driver, arduino, pc etc. may get damaged
 
 I used this hex on the pro micro  [HEX](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blob/main/Arduino/hoverserial/Singleaxisencoderpromicrowitheeprom.hex)
 
