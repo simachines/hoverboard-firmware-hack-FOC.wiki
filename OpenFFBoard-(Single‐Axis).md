@@ -1,4 +1,4 @@
-You can also build wheel base using [OpenFFB](https://github.com/Ultrawipf/OpenFFBoard) firmware for higher performance 1000hz polling and lots of other nice features. [Discord](https://discord.gg/openffboard-704355326291607614)
+You can also build wheel base using [OpenFFB](https://github.com/Ultrawipf/OpenFFBoard) firmware for higher performance 1000hz usb polling and lots of other nice features. [Discord](https://discord.gg/openffboard-704355326291607614)
 
 ![img](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blob/main/docs/pictures/Openffb%20wheelbase.png?raw=true)
 
