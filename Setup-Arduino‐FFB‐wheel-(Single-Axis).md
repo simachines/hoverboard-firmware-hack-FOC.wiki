@@ -13,6 +13,9 @@ DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wh
 
 I used this [HEX](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blob/main/Arduino/hoverserial/Singleaxisencoderpromicrowitheeprom.hex) on the pro micro but you can download a different one from ranens repo
 
-Flash with [Xloader](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader)
+Flash with [Xloader](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader). More detailed [instructions](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master#firmware-upload-procedure)
 
-More [info](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master#firmware-upload-procedure)
+You will need ranens wheel control software also, these are the recommended starter settings.
+
+![alt](https://raw.githubusercontent.com/EFeru/hoverboard-firmware-hack-FOC/23cac63d72105d313cbf6942efcfd15d7e62f2cb/docs/pictures/image.png)
+
