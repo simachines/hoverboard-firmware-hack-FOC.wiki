@@ -15,4 +15,4 @@ I used this hex on the pro micro  [HEX](https://github.com/SiMachines/hoverboard
 
 Flash with [Xloader](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader)
 
-More [info](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader)
+More [info](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master#firmware-upload-procedure)
