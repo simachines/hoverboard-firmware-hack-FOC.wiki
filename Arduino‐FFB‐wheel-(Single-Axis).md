@@ -6,7 +6,8 @@ DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wh
 - Recommended psu 24v - 42v (240w)
 - Minimum psu 19.5v, I used 130w but sometimes it turns off during gameplay because too weak. Also the board will not turn on from the power button with 19.5v, I have to bridge the button port contacts with something.
 - For encoder mounting please check on google lots of examples
-- Use 1024 ppr encoder minimum 
+- Use 1024 ppr encoder minimum for good quality ffb
+- If your using pulleys or gears make sure to multiply the ppr by the ratio and set that as ppr instead. 
 - Depending on your board the hw-pwm may be on a different pin, on my gd32f103 mcu board the pin is on the right (hall phc)
 - Psu is plugged in to the xt60 battery connector inplace of the battery, please be careful not to invert connections because there is no reverse polarity protection and your driver, arduino, pc etc. may get damaged
 
