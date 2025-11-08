@@ -7,7 +7,7 @@ The original Hardware supports two 4-pin cables that originally were connected t
 
 Typically, the mainboard brain is an [STM32F103RCT6](/docs/literature/[10]_STM32F103xC_datasheet.pdf), however some mainboards feature a [GD32F103RCT6](/docs/literature/[11]_GD32F103xx-Datasheet-Rev-2.7.pdf) which is also supported by this firmware.
 
-
+***
 ## Beginner Steps
 ### 1. Familiarize yourself with the project by reading the wiki
 ### 2. Get the required parts and tools
