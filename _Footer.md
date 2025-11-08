@@ -1,0 +1,1 @@
+For extra support or to chat you can join [Discord](https://discord.gg/openffboard-704355326291607614) 
