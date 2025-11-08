@@ -9,11 +9,11 @@ Typically, the mainboard brain is an [STM32F103RCT6](/docs/literature/[10]_STM32
 
 ***
 ## Beginner Steps
-### 1. Familiarize yourself with the project by reading the wiki
-### 2. Get the required parts and tools
-### 3. Connections
-### 4. Firmware Setup
-### 5. Flashing
+### 1. Familiarize yourself with the project
+### 2. [Hardware](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/wiki/Hardware)
+### 3. [Connections](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/wiki/Connections)
+### 4. [Firmware](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/wiki/Firmware)
+### 5. [Flashing](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/wiki/Flashing)
 
 
 
