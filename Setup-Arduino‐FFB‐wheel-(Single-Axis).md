@@ -11,11 +11,11 @@ DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wh
 - Depending on your board the hw-pwm may be on a different pin, on my gd32f103 mcu board the pin is on the right (hall phc)
 - Psu is plugged in to the xt60 battery connector inplace of the battery, please be careful not to invert connections because there is no reverse polarity protection and your driver, arduino, pc etc. may get damaged
 
-I used this [HEX](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blob/main/Arduino/hoverserial/Arduinowheelwithencoderandeeprom.hex) on the pro micro but you can download a different one from ranens repo
+I used this [HEX](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blob/main/Arduino/hoverserial/Arduinowheelwithencoderandeeprom.hex) on the pro micro but you can download a different one from Rane's repo
 
 Flash with [Xloader](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader). More detailed [instructions](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master#firmware-upload-procedure)
 
-You will need ranens wheel control software also, these are the recommended starter settings.
+You will need Rane's wheel control software also, these are the recommended starter settings.
 
 ![alt](https://raw.githubusercontent.com/EFeru/hoverboard-firmware-hack-FOC/23cac63d72105d313cbf6942efcfd15d7e62f2cb/docs/pictures/image.png)
 
