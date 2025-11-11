@@ -15,7 +15,7 @@ I used this [HEX](https://github.com/SiMachines/hoverboard-firmware-hack-FOC/blo
 
 Flash with [Xloader](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master/XLoader). More detailed [instructions](https://github.com/ranenbg/Arduino-FFB-wheel/tree/master#firmware-upload-procedure)
 
-You will need Rane's wheel control software also, these are the recommended starter settings.
+You will need Rane's wheel control [software](https://github.com/ranenbg/Arduino-FFB-gui) also, these are the recommended starter settings.
 
 ![alt](https://raw.githubusercontent.com/EFeru/hoverboard-firmware-hack-FOC/23cac63d72105d313cbf6942efcfd15d7e62f2cb/docs/pictures/image.png)
 
