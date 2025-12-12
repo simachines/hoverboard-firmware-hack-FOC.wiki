@@ -1,4 +1,5 @@
-DD Wheelbase using <img width="2351" height="1338" alt="ranen wheelbase" src="https://github.com/user-attachments/assets/5ef77ce7-e2d3-475e-99e8-7e3ed3971372" />
+DD Wheelbase using Rane's Arduino Pro Micro USB firmware
+![IMG](https://github.com/user-attachments/assets/5ef77ce7-e2d3-475e-99e8-7e3ed3971372)
 
 - HW-PWM is default with wheelbase
 - SW-PWM isn't needed unless you want to use it instead or want two inputs for joysticks etc.
