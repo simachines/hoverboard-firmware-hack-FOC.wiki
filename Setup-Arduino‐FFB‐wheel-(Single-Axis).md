@@ -1,4 +1,4 @@
-DD Wheelbase using [Arduino-FFB-wheel](https://github.com/ranenbg/Arduino-FFB-wheel)![IMG](https://raw.githubusercontent.com/SiMachines/hoverboard-firmware-hack-FOC/refs/heads/main/docs/pictures/ranen%20wheelbase.png)
+DD Wheelbase using [Arduino-FFB-wheel](<img width="2351" height="1338" alt="ranen wheelbase" src="https://github.com/user-attachments/assets/5ef77ce7-e2d3-475e-99e8-7e3ed3971372" />)
 
 - HW-PWM is default with wheelbase
 - SW-PWM isn't needed unless you want to use it instead or want two inputs for joysticks etc.
