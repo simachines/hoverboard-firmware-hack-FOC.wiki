@@ -1,7 +1,7 @@
 You can also build wheel base using [OpenFFB](https://github.com/Ultrawipf/OpenFFBoard) firmware for higher performance 1000hz usb polling and lots of other nice features. [Discord](https://discord.gg/openffboard-704355326291607614)
 
 ![img](
-https://github.com/user-attachments/assets/71ee4a61-a5c8-44c3-83aa-4a1a95cd634a
+https://github.com/simachines/hoverboard-firmware-hack-FOC/blob/main/docs/pictures/Openffb%20wheelbase.png
 )
 
 - HW-PWM is default with wheelbase
