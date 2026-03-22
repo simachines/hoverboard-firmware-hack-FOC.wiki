@@ -1,5 +1,5 @@
 DD Wheelbase using Rane's Arduino Pro Micro USB firmware
-![IMG](https://github.com/user-attachments/assets/5ef77ce7-e2d3-475e-99e8-7e3ed3971372)
+![IMG](https://github.com/simachines/hoverboard-firmware-hack-FOC/blob/main/docs/pictures/ranen%20wheelbase.png)
 
 - HW-PWM is default with wheelbase
 - SW-PWM isn't needed unless you want to use it instead or want two inputs for joysticks etc.
